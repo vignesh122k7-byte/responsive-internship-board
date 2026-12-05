@@ -1,0 +1,142 @@
+[
+  {
+    "title": "Java Backend Developer Intern",
+    "company": "BlueOrbit Labs",
+    "domain": "Java Development",
+    "location": "Bangalore",
+    "duration": "6 months",
+    "stipend": "₹18,000 / month",
+    "skills": ["Java", "Spring Boot", "SQL"],
+    "emailDomain": "blueorbit.example"
+  },
+  {
+    "title": "Frontend Developer Intern",
+    "company": "PixelNest Studio",
+    "domain": "Web Development",
+    "location": "Remote",
+    "duration": "3 months",
+    "stipend": "₹15,000 / month",
+    "skills": ["HTML", "CSS", "JavaScript"],
+    "emailDomain": "pixelnest.example"
+  },
+  {
+    "title": "Python Software Intern",
+    "company": "Cloudberry Systems",
+    "domain": "Python Development",
+    "location": "Hyderabad",
+    "duration": "4 months",
+    "stipend": "₹20,000 / month",
+    "skills": ["Python", "REST APIs", "Git"],
+    "emailDomain": "cloudberry.example"
+  },
+  {
+    "title": "Junior Data Analyst Intern",
+    "company": "Northstar Insights",
+    "domain": "Data Science",
+    "location": "Chennai",
+    "duration": "6 months",
+    "stipend": "₹16,000 / month",
+    "skills": ["Python", "SQL", "Data visualization"],
+    "emailDomain": "northstar.example"
+  },
+  {
+    "title": "Security Operations Intern",
+    "company": "Copperleaf Security",
+    "domain": "Cybersecurity",
+    "location": "Remote",
+    "duration": "5 months",
+    "stipend": "₹17,000 / month",
+    "skills": ["Network security", "Linux", "SIEM"],
+    "emailDomain": "copperleaf.example"
+  },
+  {
+    "title": "Product Designer Intern",
+    "company": "Mosaic Path",
+    "domain": "UI/UX Design",
+    "location": "Bangalore",
+    "duration": "3 months",
+    "stipend": "₹14,000 / month",
+    "skills": ["Figma", "Prototyping", "Design systems"],
+    "emailDomain": "mosaicpath.example"
+  },
+  {
+    "title": "Java Platform Engineering Intern",
+    "company": "Amberline Digital",
+    "domain": "Java Development",
+    "location": "Chennai",
+    "duration": "6 months",
+    "stipend": "₹19,000 / month",
+    "skills": ["Java", "Microservices", "Docker"],
+    "emailDomain": "amberline.example"
+  },
+  {
+    "title": "Full Stack Web Intern",
+    "company": "Juniper Works",
+    "domain": "Web Development",
+    "location": "Hyderabad",
+    "duration": "4 months",
+    "stipend": "₹18,000 / month",
+    "skills": ["JavaScript", "Node.js", "CSS"],
+    "emailDomain": "juniperworks.example"
+  },
+  {
+    "title": "Machine Learning Intern",
+    "company": "Lattice Grove",
+    "domain": "Data Science",
+    "location": "Remote",
+    "duration": "6 months",
+    "stipend": "₹22,000 / month",
+    "skills": ["Python", "Machine learning", "Pandas"],
+    "emailDomain": "latticegrove.example"
+  },
+  {
+    "title": "Python Automation Intern",
+    "company": "BrightKite Software",
+    "domain": "Python Development",
+    "location": "Bangalore",
+    "duration": "3 months",
+    "stipend": "₹15,000 / month",
+    "skills": ["Python", "Automation", "pytest"],
+    "emailDomain": "brightkite.example"
+  },
+  {
+    "title": "Application Security Intern",
+    "company": "Silver Fern Tech",
+    "domain": "Cybersecurity",
+    "location": "Hyderabad",
+    "duration": "5 months",
+    "stipend": "₹21,000 / month",
+    "skills": ["OWASP", "Web security", "Python"],
+    "emailDomain": "silverfern.example"
+  },
+  {
+    "title": "UX Research & Design Intern",
+    "company": "Kindred Interface",
+    "domain": "UI/UX Design",
+    "location": "Chennai",
+    "duration": "4 months",
+    "stipend": "₹13,000 / month",
+    "skills": ["Figma", "User research", "Wireframing"],
+    "emailDomain": "kindredinterface.example"
+  },
+  {
+    "title": "Java Application Developer Intern",
+    "company": "Redwood Loop",
+    "domain": "Java Development",
+    "location": "Remote",
+    "duration": "4 months",
+    "stipend": "₹17,000 / month",
+    "skills": ["Java", "REST APIs", "PostgreSQL"],
+    "emailDomain": "redwoodloop.example"
+  },
+  {
+    "title": "Web Accessibility Intern",
+    "company": "Everyday Web Co.",
+    "domain": "Web Development",
+    "location": "Chennai",
+    "duration": "3 months",
+    "stipend": "₹14,000 / month",
+    "skills": ["HTML", "CSS", "Accessibility"],
+    "emailDomain": "everydayweb.example"
+  }
+]

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7fc">
+    <meta name="description" content="Discover your next opportunity with curated, fictional internship listings across technology and design.">
+    <title>InternHub | Find Your Dream Internship</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to internships</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#" aria-label="InternHub home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" focusable="false">
+              <path d="M7 23.5V10.2l9-5.2 9 5.2v13.3l-9 5.2-9-5.2Z" />
+              <path d="M12 20.5v-8l8 8v-8" />
+            </svg>
+          </span>
+          <span>Intern<span class="brand-accent">Hub</span></span>
+        </a>
+        <a class="header-link" href="#internships">Explore internships <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Your next chapter starts here</p>
+          <h1 id="hero-title">Find Your Dream <span>Internship</span></h1>
+          <p class="hero-description">Real-world experience, new skills, and a first step toward work you love. Find the opportunity that fits you.</p>
+          <a class="hero-cta" href="#internships">Explore open roles <span aria-hidden="true">↓</span></a>
+          <div class="hero-proof" aria-label="Curated opportunities for emerging talent">
+            <div class="proof-avatars" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>+</span></div>
+            <p><strong>Made for your next big step</strong><br>Curated opportunities for emerging talent</p>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-outer"></div>
+          <div class="art-orbit orbit-inner"></div>
+          <div class="art-spark spark-one">✦</div>
+          <div class="art-spark spark-two">✧</div>
+          <div class="art-card card-back">
+            <span class="mini-icon mini-purple">✦</span>
+            <span class="art-line art-line-long"></span>
+            <span class="art-line art-line-short"></span>
+          </div>
+          <div class="art-card card-front">
+            <span class="mini-icon mini-blue">↗</span>
+            <span class="art-line art-line-long"></span>
+            <span class="art-line art-line-medium"></span>
+            <span class="art-tag">Your next opportunity</span>
+          </div>
+          <div class="art-note"><span class="note-check">✓</span><span><strong>Great things ahead</strong><small>One application at a time</small></span></div>
+        </div>
+      </section>
+
+      <section class="listing-section" id="internships" aria-labelledby="listing-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">Explore opportunities</p>
+            <h2 id="listing-title">Internships you'll love</h2>
+            <p class="section-subtitle">Find a role that matches your interests and helps you grow.</p>
+          </div>
+          <p class="results-count" id="results-count" aria-live="polite"></p>
+        </div>
+
+        <form class="filters" id="filter-form" role="search" aria-label="Search and filter internships">
+          <div class="search-field">
+            <label class="sr-only" for="search-input">Search by title, company, or skills</label>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            <input id="search-input" name="search" type="search" placeholder="Search title, company, or skills..." autocomplete="off">
+          </div>
+          <div class="select-field">
+            <label class="sr-only" for="domain-filter">Filter by domain</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16M7 12h10m-7 7h4"></path></svg>
+            <select id="domain-filter" name="domain">
+              <option value="">All Domains</option>
+              <option>Java Development</option>
+              <option>Web Development</option>
+              <option>Python Development</option>
+              <option>Data Science</option>
+              <option>Cybersecurity</option>
+              <option>UI/UX Design</option>
+            </select>
+          </div>
+          <div class="select-field">
+            <label class="sr-only" for="location-filter">Filter by location</label>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"></path><circle cx="12" cy="10" r="2"></circle></svg>
+            <select id="location-filter" name="location">
+              <option value="">All Locations</option>
+              <option>Remote</option>
+              <option>Chennai</option>
+              <option>Bangalore</option>
+              <option>Hyderabad</option>
+            </select>
+          </div>
+          <button class="clear-button" id="clear-filters" type="button">Clear filters</button>
+        </form>
+
+        <div id="status-message" class="status-message" role="status" aria-live="polite">Loading internships...</div>
+        <div id="internship-grid" class="internship-grid" aria-busy="true"></div>
+      </section>
+
+      <section class="closing-banner" aria-label="Get started">
+        <div class="banner-icon" aria-hidden="true">✦</div>
+        <div>
+          <h2>Your career story starts somewhere.</h2>
+          <p>Take the first step today. Your future self will thank you.</p>
+        </div>
+        <a href="#internships">Find your role <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <a class="brand footer-brand" href="#" aria-label="InternHub home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" focusable="false"><path d="M7 23.5V10.2l9-5.2 9 5.2v13.3l-9 5.2-9-5.2Z" /><path d="M12 20.5v-8l8 8v-8" /></svg>
+          </span>
+          <span>Intern<span class="brand-accent">Hub</span></span>
+        </a>
+        <p>© <span id="current-year"></span> InternHub. Built for your next big step.</p>
+        <a class="back-to-top" href="#main-content">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
